@@ -1,0 +1,1 @@
+Use a supplied deterministic field projection for the requested form. Check its output with the frozen reference before handing it off. Never infer types.

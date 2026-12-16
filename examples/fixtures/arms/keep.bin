@@ -1,0 +1,1 @@
+Apply the explicitly supplied mapping. Preserve each input value and record order. Never infer types or delete unmapped fields. In the review note, repeat that values are preserved.

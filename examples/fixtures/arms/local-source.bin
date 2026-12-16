@@ -1,0 +1,1 @@
+Use the pinned local mapping as the column/key reference, not assumptions from field names. Keep values and record order intact.
