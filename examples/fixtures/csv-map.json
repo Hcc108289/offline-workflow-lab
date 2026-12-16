@@ -1,0 +1,21 @@
+{
+  "schema": "darwin.csv-map.v1",
+  "columns": [
+    {
+      "from": "名册号",
+      "to": "record_id"
+    },
+    {
+      "from": "登记值",
+      "to": "date_text"
+    },
+    {
+      "from": "站点",
+      "to": "department"
+    },
+    {
+      "from": "备注",
+      "to": "notes"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "darwin.jsonl-map.v1",
+  "columns": [
+    {
+      "from": "通知码",
+      "to": "notice_id"
+    },
+    {
+      "from": "标题",
+      "to": "title"
+    },
+    {
+      "from": "日期原文",
+      "to": "date_text"
+    },
+    {
+      "from": "正文",
+      "to": "body"
+    }
+  ]
+}

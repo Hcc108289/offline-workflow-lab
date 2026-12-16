@@ -1,0 +1,9 @@
+{
+  "schema": "darwin.csv-experiment.v1",
+  "max_candidates": 3,
+  "strategies": [
+    "as-declared",
+    "source-order",
+    "identity"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "teaching-configuration",
+  "calls": 1,
+  "context_tokens": 4096,
+  "output_tokens": 1024,
+  "tool_calls": 1,
+  "invocation": "none"
+}
